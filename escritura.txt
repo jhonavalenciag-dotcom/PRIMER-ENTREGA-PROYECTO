@@ -1,0 +1,4 @@
+{"name": "sebastian", "id": "54321", "rool": "Doctor", "password": "00000", "ip": "", "state": ""}
+{"name": "Alejandro Valencia", "id": "1510580", "rool": "Paciente", "password": "00000", "ip": "", "state": ""}
+{"name": "Daniel", "id": "9535", "rool": "Doctor", "password": "D9872", "ip": "", "state": ""}
+{"name": "Pedro", "id": "8595", "rool": "Doctor", "password": "D9872", "ip": "", "state": ""}
